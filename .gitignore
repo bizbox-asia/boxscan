@@ -1,0 +1,13 @@
+# Compiled binaries and release artifacts
+/boxscan
+/boxscan-cli
+/dist/
+*.exe
+
+# Profiles and scratch files
+*.prof
+test.txt
+AGENTS.md
+
+# OS metadata
+.DS_Store
